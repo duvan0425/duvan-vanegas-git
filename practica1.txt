@@ -1,0 +1,14 @@
+
+<HTML>
+<head>
+<meta Charset = "UTF-8">
+<title>ADSO</title>
+</head>
+<body background="IMAGENES/Img2.jpg">
+<img src="Adso1.png" BORDER="4PX"/>
+<img src="IMAGENES/Img2.jpg" WIDHT="50PX" HEIGHT="50PX"/>
+<img src="IMAGENES/Img2.jpg" WIDHT="50%" HEIGHT="50%"/>
+<img src="https://www.appandweb.es/wp-content/uploads/2022/04/post-etapasdesarrollo-Appandweb.jpg"/>
+<img src="Adso2.png"alt="IMÁGEN DESARROLLO WEB"/>
+</body>
+</HTML>
